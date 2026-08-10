@@ -1,3 +1,5 @@
+
+
 # [INS] Server sourcemod
 These are the public source from [INS] server.<br>
 You may modify it and use it on your server as long as you give credit.<br>
@@ -14,3 +16,6 @@ http://insurgency.pro/api<br><br>
 
 Server List API (To find list of servers running on the same IP):<br>
 http://insurgency.pro/serverlist<br><br>
+
+## Discord Bot Integration
+A Node.js Discord bot is provided in the `discordbot/` directory to relay messages from Discord to the in-game chat. Please refer to `discordbot/README.md` for installation and configuration steps.
